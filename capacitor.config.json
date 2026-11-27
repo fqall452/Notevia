@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.notevia.app",
+  "appName": "NOTEVIA",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
