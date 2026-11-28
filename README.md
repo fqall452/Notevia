@@ -24,3 +24,9 @@ The workflow creates the Capacitor Android project, syncs the web app and builds
 - `npx cap add android` (only once, if `android/` does not exist)
 - `npx cap sync android`
 - `cd android && ./gradlew assembleDebug`
+
+
+## Version 3 drawing improvements
+- Expanded shape palette: oval, square, diamond, pentagon, hexagon, curved, dashed, dotted, zigzag, speech bubble, cloud, crescent, lightning, cross, bracket, and flowchart symbols.
+- Select/move, duplicate, rotate, and delete selected strokes or shapes.
+- This remains an offline-first starter; cloud sync, social accounts, full PDF annotation/reordering, and the full confirmed Auto Shape recognition system are not yet implemented.
