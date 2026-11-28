@@ -1,16 +1,26 @@
-# NOTEVIA Android project starter
+# NOTEVIA
 
-This is a buildable Capacitor 6 project intended for Android APK builds through GitHub Actions.
+NOTEVIA is a tablet-first Android notebook project built with HTML, CSS, JavaScript and Capacitor.
 
-## Included and working in this starter
-- Responsive tablet-oriented NOTEVIA interface with champagne/ivory/charcoal styling.
-- Create, edit, delete and automatically save text notes using device-local storage.
-- Drawing canvas with pen, pencil-style stroke, translucent highlighter, pixel eraser, color and size controls, undo/redo, clear, and optional stylus-only input.
-- Simple daily task list with local persistence.
-- GitHub Actions workflow to build a debug APK.
+## Current working modules
+- Notes: create, edit, delete, duplicate, search, subject filtering, tags, page colour, autosave and text export.
+- Drawing Studio: pen, ballpoint, fountain-style, pencil, highlighter, whole-stroke eraser, pixel eraser, undo/redo, clear, shape tools (line, rectangle, circle, triangle, arrow, star, heart), basic straight-line auto recognition, stylus-only input, PNG export and local save.
+- Planner: task checklist and simple habit toggles.
+- PDF Studio: import and preview a local PDF using the device PDF viewer; print/save through the viewer.
+- Creative Studio: local image sticker shelf and idea cards for mind-map brainstorming.
+- Settings: JSON backup and restore.
 
-## Not yet implemented
-PDF import/annotation/export, advanced shape recognition and editing, lasso, full notebook/folder system, stickers, full planner/habit tracking, audio, password protection, cloud backup, user accounts, chat, friends and Draw Battle are not implemented in this starter. Online/social features require a backend. Do not describe this starter as the complete NOTEVIA app.
+## Important scope notes
+This is a functional local-first foundation, not the complete originally specified product. PDF annotation/merging/reordering, advanced shape recognition and transform/lasso editing, multi-page notebook layouts, rich sticker editing, cloud sync, authentication, friends/chat and live Draw Battle are not implemented yet. Online/social features require a secure backend. Do not describe these as finished.
 
-## Build
-GitHub Actions runs `npm install`, `npx cap add android`, `npx cap sync android`, and `./gradlew assembleDebug`.
+## Build Android APK
+GitHub Actions workflow: `.github/workflows/build-apk.yml`.
+The workflow creates the Capacitor Android project, syncs the web app and builds a debug APK. Download the `NOTEVIA-APK` artifact from a successful Actions run.
+
+## Local development
+- Node.js 20
+- Java 17
+- `npm install`
+- `npx cap add android` (only once, if `android/` does not exist)
+- `npx cap sync android`
+- `cd android && ./gradlew assembleDebug`
